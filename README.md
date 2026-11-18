@@ -126,9 +126,9 @@ Capped scenarios: The Solver gravitates toward a recognizable structure: young o
 | Scenario | Salary spent | % of optimal cost | PIE retained |
 |---|---|---|---|
 | No cap | $211.39M | 100.00% | 100.00% (PIE 1.030) |
-| $150M | $119.96M | 56.75% | 91.65% |
-| $105M | _TODO_ | _TODO_ | _TODO_ |
-| $75M | $74.60M | 35.29% | 83.69% (PIE 0.862) |
+| $154647000 | $119.96M | 56.75% | 91.65% |
+| $100M | $84.16M | 39,81% | 87.96% |
+| $75M | $74.59M | 35.29% | 83.69% (PIE 0.862) |
 
 Takeaway: Cutting the budget by almost two thirds costs less than 17% of the lineup's performance, which shows how strongly NBA salaries exhibit diminishing returns.
 
