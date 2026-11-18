@@ -38,7 +38,6 @@ nba-lineup-optimizer/
 ├── scripts/
 │   └── fetch_nba_stats.py            # Pulls player stats from the NBA API
 ├── data/
-│   ├── README.md                     # Data dictionary
 │   └── nba_raw_data.xlsx             # Raw stats and salaries, unmodified
 ├── model/
 │   └── nba_lineup_optimizer.xlsx     # Cleaning, VOE model and Solver scenarios
