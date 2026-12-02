@@ -29,27 +29,7 @@ NBA contracts do not scale linearly with performance: a $50M player does not pro
 Data collection is done in Python; the whole model (cleaning, regression and optimization) is implemented in Excel; Power BI is used for visualization.
 
 ## Repository Structure
-
-```
-nba-lineup-optimizer/
-├── README.md
-├── LICENSE
-├── requirements.txt
-├── scripts/
-│   └── fetch_nba_stats.py            # Pulls player stats from the NBA API
-├── data/
-│   └── nba_raw_data.xlsx             # Raw stats and salaries, unmodified
-├── model/
-│   └── nba_lineup_optimizer.xlsx     # Cleaning, VOE model and Solver scenarios
-├── dashboard/
-│   └── nba_lineup_dashboard.pbix     # Power BI report
-└── docs/
-    ├── methodology.md                # Detailed methodology
-    └── img/
-        ├── dashboard_preview.png
-        ├── solver_architecture.png
-        └── value_over_expected_model.png
-```
+TODO
 
 ## Data Collection
 
@@ -151,9 +131,9 @@ Takeaway: Cutting the budget by almost two thirds costs less than 17% of the lin
 
 ## Tech Stack
 
-- **Python** (`nba_api`, `pandas`): data collection
-- **Microsoft Excel**: data cleaning, `XLOOKUP`, `FORECAST.LINEAR`, Solver (linear programming)
-- **Power BI**: interactive dashboard (regression curve and budget comparators)
+- **Python** (`nba_api`, `pandas`): Data collection
+- **Microsoft Excel**: Data cleaning, `XLOOKUP`, `FORECAST.LINEAR`, Solver (linear programming)
+- **Power BI**: Interactive dashboard (regression curve and budget comparators)
 
 ## Data Sources and Disclaimer
 
