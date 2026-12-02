@@ -49,7 +49,7 @@ Both datasets are stored unmodified in `data/nba_salaries.csv` and `data/nba_sta
 - Joined stats and salaries with an `XLOOKUP` wrapped in `TRIM` and `SUBSTITUTE` to remove invisible non-breaking spaces (`CHAR(160)`) that broke name matching.
 - Excluded matches that returned a salary of 0 caused by failed lookups.
 - Manually added 13 players missing from the salary source (late signings and Two-Way contracts).
-- Rotation filter: Kept only players with ≥ 25 games played and ≥ 10 minutes per game, leaving 340 players. This prevents low-minute players from distorting the averages.
+- Rotation filter: Kept only players with ≥ 25 games played and ≥ 15 minutes per game, leaving 340 players. This prevents low-minute players from distorting the averages.
 
 ## Methodology
 
@@ -73,8 +73,6 @@ Why not Plus/Minus (+/-)? It depends heavily on team quality: a good player on a
 
   `Value > 0` means the player produces more than their salary predicts (bargain). `Value < 0` means overpaid relative to production.
 
-![Value Over Expected model](docs/img/value_over_expected_model.png)
-
 ### 3. Lineup optimization (linear programming)
 
 Solved with Excel Solver using binary decision variables.
@@ -87,11 +85,7 @@ Solved with Excel Solver using binary decision variables.
 | Budget constraint | `Σ(Salary_i · SEL_i) ≤ Cap` |
 | Objective | Maximize cumulative PIE (no-cap scenario) or cumulative Value (capped scenarios) |
 
-Scenarios: **no cap**, **Salary Cap**, **$105M** and **$75M**.
-
-![Solver architecture](docs/img/solver_architecture.png)
-
-See [`docs/methodology.md`](docs/methodology.md) for the full details.
+Scenarios: **no cap**, **Salary Cap**, **$100M** and **$75M**.
 
 ## Results
 
