@@ -98,18 +98,18 @@ See [`docs/methodology.md`](docs/methodology.md) for the full details.
 Unconstrained optimum (maximizing raw PIE): Giannis Antetokounmpo, Nikola Jokić, Victor Wembanyama, Shai Gilgeous-Alexander and Luka Dončić.
 
 - Cumulative PIE: 1.030
-- Total salary: $211.39M (far above any realistic cap)
+- Total salary: $207.06M (far above any realistic cap)
 
-Capped scenarios: The Solver gravitates toward a recognizable structure: young or cheap centers (Victor Wembanyama, Jalen Duren, Robert Williams III), one superstar who justifies a near-max contract (Shai Gilgeous-Alexander), and low-cost efficient guards (T.J. McConnell, Jordan Miller).
+Capped scenarios: The Solver gravitates toward a recognizable structure: young or cheap centers (Victor Wembanyama, Jalen Duren, Robert Williams III), one superstar who justifies a near-max contract (Shai Gilgeous-Alexander), and low-cost efficient guards (T.J. McConnell, Cam Spencer).
 
 | Scenario | Salary spent | % of optimal cost | PIE retained |
 |---|---|---|---|
-| No cap | $211.39M | 100.00% | 100.00% (PIE 1.030) |
-| $154.647.000 | $119.96M | 56.75% | 91.65% |
-| $100M | $84.16M | 39,81% | 87.96% |
-| $75M | $74.59M | 35.29% | 83.69% (PIE 0.862) |
+| No cap | $207.06M | 100.00% | 100.00% (PIE 1.030) |
+| $154.647.000 | $154.19M | 74,47% | 93.79% |
+| $100M | $81.17M | 39,81% | 87.96% |
+| $75M | $74.016M | 35.75% | 85.05% (PIE 0.876) |
 
-Takeaway: Cutting the budget by almost two thirds costs less than 17% of the lineup's performance, which shows how strongly NBA salaries exhibit diminishing returns.
+Takeaway: Cutting the budget by almost two thirds costs less than 15% of the lineup's performance, which shows how strongly NBA salaries exhibit diminishing returns.
 
 ## Limitations
 
@@ -137,4 +137,4 @@ Takeaway: Cutting the budget by almost two thirds costs less than 17% of the lin
 
 ## Data Sources and Disclaimer
 
-Player statistics come from the official NBA stats API; salary data comes from _TODO: source_. All data belongs to its respective owners and is included here for educational and portfolio purposes only. This project is not affiliated with or endorsed by the NBA.
+Player statistics come from the official NBA stats API; salary data comes from HoopsHype. All data belongs to its respective owners and is included here for educational and portfolio purposes only. This project is not affiliated with or endorsed by the NBA.
