@@ -2,22 +2,19 @@
 
 Which starting five gives the most on-court impact per dollar? This project combines regression analysis and linear programming (Excel Solver) to build the best possible NBA starting lineup (2 Guards, 2 Forwards, 1 Center) for the 2025-26 season under different salary-cap constraints, and presents the results in a Power BI dashboard.
 
-> Key result: with a $75M budget (only 35.29% of the unconstrained optimum's cost), the optimized lineup still retains 83.69% of the maximum achievable PIE.
-
-foto dashboard
+> Key result: with a $75M budget (only 35.75% of the unconstrained optimum's cost), the optimized lineup still retains 85.05% of the maximum achievable PIE.
 
 ## Table of Contents
 
 1. [Project Overview](#project-overview)
-2. [Repository Structure](#repository-structure)
-3. [Data Collection](#data-collection)
-4. [Data Cleaning](#data-cleaning)
-5. [Methodology](#methodology)
-6. [Results](#results)
-7. [Limitations](#limitations)
-8. [How to Reproduce](#how-to-reproduce)
-9. [Tech Stack](#tech-stack)
-10. [Data Sources and Disclaimer](#data-sources-and-disclaimer)
+2. [Data Collection](#data-collection)
+3. [Data Cleaning](#data-cleaning)
+4. [Methodology](#methodology)
+5. [Results](#results)
+6. [Limitations](#limitations)
+7. [How to Reproduce](#how-to-reproduce)
+8. [Tech Stack](#tech-stack)
+9. [Data Sources and Disclaimer](#data-sources-and-disclaimer)
 
 ## Project Overview
 
@@ -27,9 +24,6 @@ NBA contracts do not scale linearly with performance: a $50M player does not pro
 2. Given a salary budget, which legal starting five maximizes performance?
 
 Data collection is done in Python; the whole model (cleaning, regression and optimization) is implemented in Excel; Power BI is used for visualization.
-
-## Repository Structure
-TODO
 
 ## Data Collection
 
